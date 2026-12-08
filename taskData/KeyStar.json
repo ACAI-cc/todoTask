@@ -1684,9 +1684,9 @@
       "id": "1792654655887-31sjlj8l2",
       "title": "国网协议上报摄像头巡检信息",
       "moduleId": "not-started",
-      "completed": false,
+      "completed": true,
       "createdAt": 1792654655887,
-      "completedAt": null,
+      "completedAt": 1796697956388,
       "quadrant": "important_not_urgent",
       "sourceModuleId": null,
       "movedToModuleId": null,
@@ -1694,15 +1694,15 @@
       "movedAt": null,
       "contact": null,
       "originId": "1792654655887-31sjlj8l2",
-      "status": "todo"
+      "status": "completed"
     },
     {
       "id": "1792654662437-qmmvue1pk",
       "title": "关键点绘制",
       "moduleId": "not-started",
-      "completed": false,
+      "completed": true,
       "createdAt": 1792654662437,
-      "completedAt": null,
+      "completedAt": 1796697958018,
       "quadrant": "important_not_urgent",
       "sourceModuleId": null,
       "movedToModuleId": null,
@@ -1710,7 +1710,7 @@
       "movedAt": null,
       "contact": null,
       "originId": "1792654662437-qmmvue1pk",
-      "status": "todo"
+      "status": "completed"
     },
     {
       "id": "1792660771785-qxsel40ws",
@@ -1935,6 +1935,38 @@
       "movedAt": null,
       "contact": null,
       "originId": "1795598601562-eb3zdqpvy"
+    },
+    {
+      "id": "1796697983708-77aynwiu6",
+      "title": "和算法联调多采样图",
+      "moduleId": "paused",
+      "status": "todo",
+      "completed": false,
+      "createdAt": 1796697983708,
+      "completedAt": null,
+      "quadrant": null,
+      "sourceModuleId": null,
+      "movedToModuleId": null,
+      "movedToTaskId": null,
+      "movedAt": null,
+      "contact": "范艳",
+      "originId": "1796697983708-77aynwiu6"
+    },
+    {
+      "id": "1796698035601-671ax8jx8",
+      "title": "多采样图传递算法开发",
+      "moduleId": "1784702431305-5wime6wsc",
+      "status": "completed",
+      "completed": true,
+      "createdAt": 1796698035601,
+      "completedAt": 1796698042426,
+      "quadrant": null,
+      "sourceModuleId": null,
+      "movedToModuleId": null,
+      "movedToTaskId": null,
+      "movedAt": null,
+      "contact": null,
+      "originId": "1796698035601-671ax8jx8"
     }
   ],
   "modules": [
